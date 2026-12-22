@@ -4,8 +4,8 @@
 
 <table>
   <tr>
-    <td width="50%"><a href="https://thahntann.github.io/noelens/"><img src="assets/noelens.webp" alt="Cây thông của noelens với quà và người tuyết"></a></td>
-    <td width="50%"><a href="https://thahntann.github.io/birthday-3d/"><img src="assets/birthday-3d.webp" alt="Bánh năm tầng của birthday-3d bằng hạt sáng"></a></td>
+    <td width="50%"><a href="https://thahntann.github.io/noelens/"><img src="assets/noelens.avif" alt="Cây thông của noelens với quà và người tuyết"></a></td>
+    <td width="50%"><a href="https://thahntann.github.io/birthday-3d/"><img src="assets/birthday-3d.avif" alt="Bánh năm tầng của birthday-3d bằng hạt sáng"></a></td>
   </tr>
   <tr>
     <td valign="top">
