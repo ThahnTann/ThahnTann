@@ -1,6 +1,6 @@
 <p align="right"><sub>English · <a href="README.vi.md">Tiếng Việt</a></sub></p>
 
-<img src="assets/hero.avif" width="100%" alt="Points of light gather into The Starry Night, a Christmas tree and a birthday cake">
+<img src="assets/hero-en.avif" width="100%" alt="Points of light gather into The Starry Night, a Christmas tree and a birthday cake">
 
 <p>
   <picture>
