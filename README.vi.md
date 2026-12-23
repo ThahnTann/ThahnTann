@@ -1,6 +1,6 @@
 <p align="right"><sub><a href="README.md">English</a> · Tiếng Việt</sub></p>
 
-<img src="assets/hero-vi.avif" width="100%" alt="Hạt sáng lần lượt kết thành bức Đêm đầy sao, cây thông Giáng sinh và bánh sinh nhật">
+<img src="assets/hero-vi.avif" width="100%" alt="Hạt sáng lần lượt kết thành bức Đêm đầy sao trong khung vàng, cây thông Giáng sinh và bánh sinh nhật">
 
 <a href="https://vincentsky.demsao.workers.dev/?lang=vi">
   <picture>
