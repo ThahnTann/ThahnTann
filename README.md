@@ -19,7 +19,7 @@
       <h3><a href="https://vincentsky.demsao.workers.dev/?lang=vi">Bầu trời của Vincent</a></h3>
       <p>Trò chơi đi qua tám nơi gắn với đời Van Gogh. Người chơi cầm cọ tô lại từng trang ký hoạ, rồi đọc thư để đoán xem bức tranh nào đang giấu trong đó. Có 100 bức để sưu tầm, giao diện tiếng Việt và tiếng Anh.</p>
       <p><code>TypeScript</code> <code>Three.js</code> <code>GLSL</code> <code>GSAP</code></p>
-      <p><a href="https://vincentsky.demsao.workers.dev/?lang=vi"><b>Chơi</b></a> · <a href="https://vincentsky.demsao.workers.dev/?lang=en">English</a></p>
+      <p><a href="https://vincentsky.demsao.workers.dev/?lang=vi"><b>Chơi</b></a> · <a href="https://vincentsky.demsao.workers.dev/?lang=en">English</a> · <a href="https://github.com/ThahnTann/vincents-sky">Mã nguồn</a></p>
     </td>
   </tr>
   <tr>
