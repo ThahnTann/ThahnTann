@@ -19,11 +19,11 @@
 <p align="center"><a href="https://vincentsky.demsao.workers.dev/?lang=vi"><b>Chơi</b></a> · <a href="https://github.com/ThahnTann/vincents-sky/blob/main/README.vi.md">Giới thiệu</a></p>
 
 <p align="center">
-  <a href="https://thahntann.github.io/noelens/"><img src="assets/noelens-vi.avif" width="418" alt="Noelens: album Giáng sinh có cây thông quấn bằng tên những người trong ảnh"></a>
-  <a href="https://thahntann.github.io/birthday-3d/"><img src="assets/birthday-3d-vi.avif" width="418" alt="Thiệp sinh nhật 3D: bánh năm tầng dựng từ hạt sáng, bung ra thành ảnh và một lá thư"></a>
+  <a href="https://noelens-demo.demsao.workers.dev/"><img src="assets/noelens-vi.avif" width="418" alt="Noelens: album Giáng sinh có cây thông quấn bằng tên những người trong ảnh"></a>
+  <a href="https://birthday-3d.demsao.workers.dev/"><img src="assets/birthday-3d-vi.avif" width="418" alt="Thiệp sinh nhật 3D: bánh năm tầng dựng từ hạt sáng, bung ra thành ảnh và một lá thư"></a>
 </p>
 
 <p align="center">
-  Noelens: <a href="https://thahntann.github.io/noelens/"><b>Mở album</b></a> · <a href="https://thahntann.github.io/noelens/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/noelens">Mã nguồn</a><br>
-  Thiệp sinh nhật 3D: <a href="https://thahntann.github.io/birthday-3d/"><b>Mở thiệp</b></a> · <a href="https://thahntann.github.io/birthday-3d/docs/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/birthday-3d">Mã nguồn</a>
+  Noelens: <a href="https://noelens-demo.demsao.workers.dev/"><b>Mở album</b></a> · <a href="https://noelens-demo.demsao.workers.dev/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/noelens">Giới thiệu</a><br>
+  Thiệp sinh nhật 3D: <a href="https://birthday-3d.demsao.workers.dev/"><b>Mở thiệp</b></a> · <a href="https://birthday-3d.demsao.workers.dev/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/birthday-3d">Giới thiệu</a>
 </p>
