@@ -1,43 +1,29 @@
-<img src="assets/hero.avif" width="100%" alt="Hạt sáng lần lượt kết thành bức Đêm đầy sao, cây thông Giáng sinh và bánh sinh nhật">
+<p align="right"><sub>English · <a href="README.vi.md">Tiếng Việt</a></sub></p>
 
-<h3 align="center">Đồ hoạ 3D chạy trong trình duyệt</h3>
-<p align="center">Bấm vào ảnh của từng dự án để mở, xem được trên cả điện thoại và máy tính.</p>
+<img src="assets/hero.avif" width="100%" alt="Points of light gather into The Starry Night, a Christmas tree and a birthday cake">
 
-<p align="center">
+<p>
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/tools-light.svg">
-    <img src="assets/tools-dark.svg" alt="Three.js, GLSL, WebGL2, TypeScript, GSAP, Web Audio, Vite, Cloudflare">
+    <source media="(max-width: 640px)" srcset="assets/tools-en-narrow.avif">
+    <img src="assets/tools-en.avif" width="100%" alt="3D graphics that run in the browser. Three.js, GLSL, WebGL2, TypeScript, GSAP, Web Audio, Vite, Cloudflare">
   </picture>
 </p>
 
-<table>
-  <tr>
-    <td colspan="2"><a href="https://vincentsky.demsao.workers.dev/?lang=vi"><img src="assets/vincents-sky.avif" width="100%" alt="Ngôi làng sơn dầu ban đêm với cối xay quay, sao xoáy và đom đóm"></a></td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://vincentsky.demsao.workers.dev/?lang=vi">Bầu trời của Vincent</a></h3>
-      <p>Trò chơi đi qua tám nơi gắn với đời Van Gogh. Người chơi cầm cọ tô lại từng trang ký hoạ, rồi đọc thư để đoán xem bức tranh nào đang giấu trong đó. Có 100 bức để sưu tầm, giao diện tiếng Việt và tiếng Anh.</p>
-      <p><code>TypeScript</code> <code>Three.js</code> <code>GLSL</code> <code>GSAP</code></p>
-      <p><a href="https://vincentsky.demsao.workers.dev/?lang=vi"><b>Chơi</b></a> · <a href="https://vincentsky.demsao.workers.dev/?lang=en">English</a> · <a href="https://github.com/ThahnTann/vincents-sky">Mã nguồn</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://thahntann.github.io/noelens/"><img src="assets/noelens.avif" width="100%" alt="Cây thông của Noelens với quà và người tuyết"></a></td>
-    <td width="50%"><a href="https://thahntann.github.io/birthday-3d/"><img src="assets/birthday-3d.avif" width="100%" alt="Bánh sinh nhật năm tầng bằng hạt sáng"></a></td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/ThahnTann/noelens">Noelens</a></h3>
-      <p>Album Giáng sinh có cây thông quấn bằng tên của những người trong ảnh. Chạm hai lần, cây bung ra và ảnh bay kín màn hình. Ngôi sao trên đỉnh sáng lên đúng đoạn cao trào của bài hát.</p>
-      <p><code>Three.js</code> <code>GLSL</code> <code>Vite</code></p>
-      <p><a href="https://thahntann.github.io/noelens/"><b>Mở album</b></a> · <a href="https://thahntann.github.io/noelens/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/noelens">Mã nguồn</a></p>
-    </td>
-    <td valign="top">
-      <h3><a href="https://github.com/ThahnTann/birthday-3d">Thiệp sinh nhật 3D</a></h3>
-      <p>Người nhận mở quà và nhìn chiếc bánh năm tầng dựng lên từ hạt sáng. Chạm hai lần, bánh vỡ ra thành ảnh kỷ niệm và một lá thư. Nhạc nền do trình duyệt chơi từng nốt.</p>
-      <p><code>Three.js</code> <code>GLSL</code> <code>Web Audio</code></p>
-      <p><a href="https://thahntann.github.io/birthday-3d/"><b>Mở thiệp</b></a> · <a href="https://thahntann.github.io/birthday-3d/docs/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/birthday-3d">Mã nguồn</a></p>
-    </td>
-  </tr>
-</table>
+<a href="https://vincentsky.demsao.workers.dev/?lang=en">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/vincents-sky-en-narrow.avif">
+    <img src="assets/vincents-sky-en.avif" width="100%" alt="Vincent’s Sky: a game set in eight places from Van Gogh’s life, with sketched pages to paint and 100 paintings to collect">
+  </picture>
+</a>
+
+<p align="center"><a href="https://vincentsky.demsao.workers.dev/?lang=en"><b>Play</b></a> · <a href="https://github.com/ThahnTann/vincents-sky">About</a></p>
+
+<p align="center">
+  <a href="https://thahntann.github.io/noelens/"><img src="assets/noelens-en.avif" width="418" alt="Noelens: a Christmas album with a tree wound out of the names in your photos"></a>
+  <a href="https://thahntann.github.io/birthday-3d/"><img src="assets/birthday-3d-en.avif" width="418" alt="3D Birthday Card: a five-tier cake of light that scatters into photos and a letter"></a>
+</p>
+
+<p align="center">
+  Noelens: <a href="https://thahntann.github.io/noelens/"><b>Open the album</b></a> · <a href="https://thahntann.github.io/noelens/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/noelens">Source</a><br>
+  3D Birthday Card: <a href="https://thahntann.github.io/birthday-3d/"><b>Open the card</b></a> · <a href="https://thahntann.github.io/birthday-3d/docs/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/birthday-3d">Source</a>
+</p>
