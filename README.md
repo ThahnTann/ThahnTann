@@ -2,13 +2,6 @@
 
 <img src="assets/hero-en.avif" width="100%" alt="Points of light gather into The Starry Night, a Christmas tree and a birthday cake">
 
-<p>
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/tools-en-narrow.avif">
-    <img src="assets/tools-en.avif" width="100%" alt="3D graphics that run in the browser. Three.js, GLSL, WebGL2, TypeScript, GSAP, Web Audio, Vite, Cloudflare">
-  </picture>
-</p>
-
 <a href="https://vincentsky.demsao.workers.dev/?lang=en">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/vincents-sky-en-narrow.avif">

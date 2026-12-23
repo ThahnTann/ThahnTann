@@ -2,13 +2,6 @@
 
 <img src="assets/hero-vi.avif" width="100%" alt="Hạt sáng lần lượt kết thành bức Đêm đầy sao, cây thông Giáng sinh và bánh sinh nhật">
 
-<p>
-  <picture>
-    <source media="(max-width: 640px)" srcset="assets/tools-vi-narrow.avif">
-    <img src="assets/tools-vi.avif" width="100%" alt="Đồ hoạ 3D chạy trong trình duyệt. Three.js, GLSL, WebGL2, TypeScript, GSAP, Web Audio, Vite, Cloudflare">
-  </picture>
-</p>
-
 <a href="https://vincentsky.demsao.workers.dev/?lang=vi">
   <picture>
     <source media="(max-width: 640px)" srcset="assets/vincents-sky-vi-narrow.avif">
