@@ -1,19 +1,19 @@
 <p align="right"><sub>English · <a href="README.vi.md">Tiếng Việt</a></sub></p>
 
-<img src="images/hero-en.avif" width="100%" alt="The Starry Night in a gold frame, a Christmas tree, a globe and a class chart, each built from points of light and turning into the next">
+<img src="images/banner-en.avif" width="100%" alt="The Starry Night in a gold frame, a Christmas tree, a globe and a class chart, each built from points of light and turning into the next">
 
 3D scenes that run in the browser, and tools for teachers in Vietnam.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ThahnTann/vincents-sky"><img src="images/vincents-sky-en.webp" width="100%" alt="Almond Blossom in a gold frame, with a magnifier and the story of the painting"></a>
+      <a href="https://github.com/ThahnTann/vincents-sky"><img src="images/almond-blossom-en.webp" width="100%" alt="Almond Blossom in a gold frame, with a magnifier and the story of the painting"></a>
       <h3>Vincent’s Sky</h3>
       <p>A browser game about Vincent van Gogh. Paint 16 sketched pages, solve the riddles in his letters and collect 100 paintings.</p>
       <p><a href="https://vincentsky.demsao.workers.dev/?lang=en"><b>Play</b></a> · <a href="https://github.com/ThahnTann/vincents-sky">About</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ThahnTann/noelens"><img src="images/noelens.webp" width="100%" alt="A golden Christmas tree wound out of names, with gifts and a snowman"></a>
+      <a href="https://github.com/ThahnTann/noelens"><img src="images/noelens-tree.webp" width="100%" alt="A golden Christmas tree wound out of names, with gifts and a snowman"></a>
       <h3>Noelens</h3>
       <p>A 3D Christmas photo album. The names of the people in it wind into the tree.</p>
       <p><a href="https://noelens-demo.demsao.workers.dev/"><b>Open the album</b></a> · <a href="https://noelens-demo.demsao.workers.dev/demo.mp4">Video</a> · <a href="https://github.com/ThahnTann/noelens">About</a></p>
